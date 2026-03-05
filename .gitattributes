@@ -1,0 +1,20 @@
+# Standardize line endings for all files
+* text=auto
+
+# C/C++ source files
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+
+# Windows-specific files
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.vcxproj.user text eol=crlf
+*.sln text eol=crlf
+
+# Binary files
+*.lib binary
+*.dll binary
+*.exe binary
+*.obj binary
